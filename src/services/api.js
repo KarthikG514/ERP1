@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE = 'http://localhost:8000';
+const BASE = 'https://agenticerp-git-main-yogeshs-projects-d137edb1.vercel.app';
 const ax = axios.create({ baseURL: BASE });
 
 ax.interceptors.request.use(cfg => {
